@@ -7,4 +7,4 @@ A repository for all my digitised recipes
 
 | Name | Origin | Description |
 |------|--------|-------------|
-| Ancho Chicken & Rice | Own creation | Medium spice chicken and rice dish |
+| [Ancho Chicken & Rice](<Ancho Chicken & Rice/README.md>) | Own creation | Medium spice chicken and rice dish |
